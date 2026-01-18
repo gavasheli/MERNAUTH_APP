@@ -1,0 +1,13 @@
+video link: https://www.youtube.com/watch?v=7BTsepZ9xp8
+
+npm i express cors dotenv nodemon jsonwebtoken mongoose bcryptjs nodemailer cookie-parser
+
+current time: https://youtu.be/7BTsepZ9xp8?t=554
+
+
+
+frontend: 
+
+npm create vite@latest
+
+npm install axios react-router-dom react-toastify
